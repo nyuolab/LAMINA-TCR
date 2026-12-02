@@ -1,0 +1,27 @@
+# Core dependencies for LAMINA-TCR training, molecular benchmarks, and clinical evaluation
+# Python 3.11+ recommended. Install a PyTorch build matching your CUDA/CPU platform.
+torch>=2.4
+numpy>=1.26
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+statsmodels>=0.14
+tqdm>=4.66
+jupyterlab>=4.2
+ipykernel>=6.29
+openpyxl>=3.1
+
+# Hi-TpH protein language model baselines (Notebook 02; TAPE uses BertModel directly)
+transformers>=4.45
+huggingface-hub>=0.25
+
+# Clinical ICB cohort preparation & baselines (Notebooks 04 & 06)
+rdata>=0.11
+# Optional for MHCflurry neoantigen/pMHC baselines (Notebooks 04 & 06):
+# mhcflurry>=2.1
+# Optional for pMTnet baseline (Notebook 06):
+# tensorflow>=2.15
+# tf-keras>=2.15
+# Optional for TCRDiff baseline (Notebook 06):
+# easydict>=1.10
+# pyyaml>=6.0

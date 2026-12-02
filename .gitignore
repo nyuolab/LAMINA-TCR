@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+/.venv/
+outputs/
+
+# Only the attributed pooled training set is included under data/.
+/data/*
+!/data/pooled_corpora/
+/data/pooled_corpora/*
+!/data/pooled_corpora/pooled_training_positives.csv.gz
+
+# Raw IEDB archives (README section 2.2)
+/airr_full.zip
+/tcr_full_v3.zip
+
+# Downloaded ensemble and locally trained checkpoints
+/checkpoints/
