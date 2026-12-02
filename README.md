@@ -6,6 +6,8 @@ The pooled training set from the paper can be downloaded from [`data/pooled_corp
 
 ## Quick Start
 
+For patient-level scoring, open [the repertoire and neoantigen quick start](00_quickstart_patient_scoring.ipynb).
+
 The full 32-model ensemble checkpoint is available for download from [HuggingFace](https://huggingface.co/WeiHua/LAMINA-TCR). To score a TCR–peptide–HLA complex right away with the 32-checkpoint ensemble (`checkpoints/lamina_pooled_32seed_ensemble.pt`), see **[`00_quickstart_inference.ipynb`](00_quickstart_inference.ipynb)** or run:
 
 ```python
@@ -36,6 +38,7 @@ This repository also contains the full pipeline to reproduce all results in the 
 .
 ├── lamina_tcr.py                                # Single helper module: encoding, Lamina, LaminaEnsemble, Smooth-AP, bilinear scorer
 ├── 00_quickstart_inference.ipynb                # Quick start: load single 32-model ensemble .pt and score TCR–pMHC pairs
+├── 00_quickstart_patient_scoring.ipynb          # Score one repertoire against candidate neoantigens
 ├── 01_train_hitph_models.ipynb                  # Train Level II (CDR3β) and Level III (paired CDR3αβ) on Hi-TpH
 ├── 02_molecular_and_functional_benchmarks.ipynb # IMMREP2023, TetTCR-SeqHD, IEDB functional assays
 ├── 03_train_pooled_clinical_models.ipynb        # Assemble 66,905-row pooled corpus, train 32 seeds & pack single ensemble .pt
